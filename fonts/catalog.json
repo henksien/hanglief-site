@@ -1,0 +1,254 @@
+{
+ "_toelichting": "30 lettertypes voor de configurator. materials: waarin het font betrouwbaar te maken is (getest met src/evaluate-fonts.ts). Messing (lijn 1,5 mm, frees 1 mm) alleen voor fonts die er na visuele keuring strak uitzien; bij de rest lopen binnenruimtes dicht. style: filter in de configurator. Licenties in fonts/licenses (SIL OFL 1.1 of Apache 2.0, commercieel gebruik toegestaan).",
+ "fonts": [
+  {
+   "id": "greatvibes",
+   "name": "Great Vibes",
+   "style": "Elegant",
+   "materials": [
+    "acryl"
+   ]
+  },
+  {
+   "id": "alexbrush",
+   "name": "Alex Brush",
+   "style": "Elegant",
+   "materials": [
+    "acryl"
+   ]
+  },
+  {
+   "id": "allura",
+   "name": "Allura",
+   "style": "Elegant",
+   "materials": [
+    "acryl"
+   ]
+  },
+  {
+   "id": "arizonia",
+   "name": "Arizonia",
+   "style": "Elegant",
+   "materials": [
+    "acryl"
+   ]
+  },
+  {
+   "id": "parisienne",
+   "name": "Parisienne",
+   "style": "Elegant",
+   "materials": [
+    "acryl"
+   ]
+  },
+  {
+   "id": "pinyonscript",
+   "name": "Pinyon Script",
+   "style": "Elegant",
+   "materials": [
+    "acryl"
+   ]
+  },
+  {
+   "id": "italianno",
+   "name": "Italianno",
+   "style": "Elegant",
+   "materials": [
+    "acryl"
+   ]
+  },
+  {
+   "id": "tangerine",
+   "name": "Tangerine",
+   "style": "Elegant",
+   "materials": [
+    "acryl"
+   ]
+  },
+  {
+   "id": "ephesis",
+   "name": "Ephesis",
+   "style": "Elegant",
+   "materials": [
+    "acryl"
+   ]
+  },
+  {
+   "id": "mrdehaviland",
+   "name": "Mr De Haviland",
+   "style": "Elegant",
+   "materials": [
+    "acryl",
+    "messing"
+   ]
+  },
+  {
+   "id": "luxuriousscript",
+   "name": "Luxurious Script",
+   "style": "Elegant",
+   "materials": [
+    "acryl"
+   ]
+  },
+  {
+   "id": "imperialscript",
+   "name": "Imperial Script",
+   "style": "Elegant",
+   "materials": [
+    "acryl"
+   ]
+  },
+  {
+   "id": "sacramento",
+   "name": "Sacramento",
+   "style": "Minimaal",
+   "materials": [
+    "acryl",
+    "messing"
+   ]
+  },
+  {
+   "id": "msmadi",
+   "name": "Ms Madi",
+   "style": "Minimaal",
+   "materials": [
+    "acryl",
+    "messing"
+   ]
+  },
+  {
+   "id": "meowscript",
+   "name": "Meow Script",
+   "style": "Minimaal",
+   "materials": [
+    "acryl",
+    "messing"
+   ]
+  },
+  {
+   "id": "birthstone",
+   "name": "Birthstone",
+   "style": "Minimaal",
+   "materials": [
+    "acryl"
+   ]
+  },
+  {
+   "id": "dancingscript",
+   "name": "Dancing Script",
+   "style": "Speels",
+   "materials": [
+    "acryl",
+    "messing"
+   ]
+  },
+  {
+   "id": "satisfy",
+   "name": "Satisfy",
+   "style": "Speels",
+   "materials": [
+    "acryl",
+    "messing"
+   ]
+  },
+  {
+   "id": "damion",
+   "name": "Damion",
+   "style": "Speels",
+   "materials": [
+    "acryl",
+    "messing"
+   ]
+  },
+  {
+   "id": "cookie",
+   "name": "Cookie",
+   "style": "Speels",
+   "materials": [
+    "acryl",
+    "messing"
+   ]
+  },
+  {
+   "id": "grandhotel",
+   "name": "Grand Hotel",
+   "style": "Speels",
+   "materials": [
+    "acryl"
+   ]
+  },
+  {
+   "id": "playball",
+   "name": "Playball",
+   "style": "Speels",
+   "materials": [
+    "acryl"
+   ]
+  },
+  {
+   "id": "norican",
+   "name": "Norican",
+   "style": "Speels",
+   "materials": [
+    "acryl"
+   ]
+  },
+  {
+   "id": "euphoriascript",
+   "name": "Euphoria Script",
+   "style": "Speels",
+   "materials": [
+    "acryl"
+   ]
+  },
+  {
+   "id": "rougescript",
+   "name": "Rouge Script",
+   "style": "Speels",
+   "materials": [
+    "acryl"
+   ]
+  },
+  {
+   "id": "pacifico",
+   "name": "Pacifico",
+   "style": "Krachtig",
+   "materials": [
+    "acryl",
+    "messing"
+   ]
+  },
+  {
+   "id": "lobster",
+   "name": "Lobster",
+   "style": "Krachtig",
+   "materials": [
+    "acryl"
+   ]
+  },
+  {
+   "id": "yellowtail",
+   "name": "Yellowtail",
+   "style": "Krachtig",
+   "materials": [
+    "acryl"
+   ]
+  },
+  {
+   "id": "kaushanscript",
+   "name": "Kaushan Script",
+   "style": "Krachtig",
+   "materials": [
+    "acryl"
+   ]
+  },
+  {
+   "id": "mrdafoe",
+   "name": "Mr Dafoe",
+   "style": "Krachtig",
+   "materials": [
+    "acryl"
+   ]
+  }
+ ]
+}
