@@ -2,14 +2,6 @@
  "_toelichting": "Geselecteerde lettertypes (sierlijke haarlijn-fonts verwijderd 2026-12-13: te dun om mooi te snijden) voor de configurator. materials: waarin het font betrouwbaar te maken is (getest met src/evaluate-fonts.ts). Messing (lijn 1,5 mm, frees 1 mm) alleen voor fonts die er na visuele keuring strak uitzien; bij de rest lopen binnenruimtes dicht. style: filter in de configurator. Licenties in fonts/licenses (SIL OFL 1.1 of Apache 2.0, commercieel gebruik toegestaan).",
  "fonts": [
   {
-   "id": "greatvibes",
-   "name": "Great Vibes",
-   "style": "Elegant",
-   "materials": [
-    "acryl"
-   ]
-  },
-  {
    "id": "sacramento",
    "name": "Sacramento",
    "style": "Elegant",
