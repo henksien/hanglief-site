@@ -1,13 +1,86 @@
 {
- "_toelichting": "Geselecteerde lettertypes (sierlijke haarlijn-fonts verwijderd 2026-12-13: te dun om mooi te snijden) voor de configurator. materials: waarin het font betrouwbaar te maken is (getest met src/evaluate-fonts.ts). Messing (lijn 1,5 mm, frees 1 mm) alleen voor fonts die er na visuele keuring strak uitzien; bij de rest lopen binnenruimtes dicht. style: filter in de configurator. Licenties in fonts/licenses (SIL OFL 1.1 of Apache 2.0, commercieel gebruik toegestaan).",
+ "_toelichting": "Geselecteerde lettertypes (sierlijke haarlijn-fonts verwijderd 2026-12-13: te dun om mooi te snijden) voor de configurator. materials: waarin het font betrouwbaar te maken is (getest met src/evaluate-fonts.ts). Messing (lijn 1,5 mm, frees 1 mm) alleen voor fonts die er na visuele keuring strak uitzien; bij de rest lopen binnenruimtes dicht. style: filter in de configurator. Licenties in fonts/licenses (SIL OFL 1.1 of Apache 2.0, commercieel gebruik toegestaan). 2026-12-14: 7 stevige lettertypes toegevoegd na keuring met src/evaluate-new.ts (één stuk, geen losse brugjes, binnenruimtes open) en visuele controle.",
  "fonts": [
   {
-   "id": "sacramento",
-   "name": "Sacramento",
-   "style": "Elegant",
+   "id": "pacifico",
+   "name": "Pacifico",
+   "style": "Krachtig",
    "materials": [
     "acryl",
     "messing"
+   ]
+  },
+  {
+   "id": "damion",
+   "name": "Damion",
+   "style": "Speels",
+   "materials": [
+    "acryl",
+    "messing"
+   ]
+  },
+  {
+   "id": "leckerli",
+   "name": "Leckerli One",
+   "style": "Speels",
+   "materials": [
+    "acryl"
+   ]
+  },
+  {
+   "id": "molle",
+   "name": "Molle",
+   "style": "Retro",
+   "materials": [
+    "acryl"
+   ]
+  },
+  {
+   "id": "oleoscript",
+   "name": "Oleo Script",
+   "style": "Retro",
+   "materials": [
+    "acryl"
+   ]
+  },
+  {
+   "id": "lobstertwo",
+   "name": "Lobster Two",
+   "style": "Retro",
+   "materials": [
+    "acryl"
+   ]
+  },
+  {
+   "id": "norican",
+   "name": "Norican",
+   "style": "Speels",
+   "materials": [
+    "acryl"
+   ]
+  },
+  {
+   "id": "yellowtail",
+   "name": "Yellowtail",
+   "style": "Krachtig",
+   "materials": [
+    "acryl"
+   ]
+  },
+  {
+   "id": "playball",
+   "name": "Playball",
+   "style": "Speels",
+   "materials": [
+    "acryl"
+   ]
+  },
+  {
+   "id": "grandhotel",
+   "name": "Grand Hotel",
+   "style": "Speels",
+   "materials": [
+    "acryl"
    ]
   },
   {
@@ -29,15 +102,6 @@
    ]
   },
   {
-   "id": "damion",
-   "name": "Damion",
-   "style": "Speels",
-   "materials": [
-    "acryl",
-    "messing"
-   ]
-  },
-  {
    "id": "cookie",
    "name": "Cookie",
    "style": "Speels",
@@ -47,50 +111,18 @@
    ]
   },
   {
-   "id": "grandhotel",
-   "name": "Grand Hotel",
-   "style": "Speels",
-   "materials": [
-    "acryl"
-   ]
-  },
-  {
-   "id": "playball",
-   "name": "Playball",
-   "style": "Speels",
-   "materials": [
-    "acryl"
-   ]
-  },
-  {
-   "id": "norican",
-   "name": "Norican",
-   "style": "Speels",
-   "materials": [
-    "acryl"
-   ]
-  },
-  {
-   "id": "pacifico",
-   "name": "Pacifico",
-   "style": "Krachtig",
+   "id": "sacramento",
+   "name": "Sacramento",
+   "style": "Elegant",
    "materials": [
     "acryl",
     "messing"
    ]
   },
   {
-   "id": "yellowtail",
-   "name": "Yellowtail",
-   "style": "Krachtig",
-   "materials": [
-    "acryl"
-   ]
-  },
-  {
-   "id": "mrdafoe",
-   "name": "Mr Dafoe",
-   "style": "Krachtig",
+   "id": "sofia",
+   "name": "Sofia",
+   "style": "Speels",
    "materials": [
     "acryl"
    ]
@@ -104,9 +136,25 @@
    ]
   },
   {
+   "id": "lilyscript",
+   "name": "Lily Script One",
+   "style": "Speels",
+   "materials": [
+    "acryl"
+   ]
+  },
+  {
    "id": "courgette",
    "name": "Courgette",
    "style": "Speels",
+   "materials": [
+    "acryl"
+   ]
+  },
+  {
+   "id": "mrdafoe",
+   "name": "Mr Dafoe",
+   "style": "Krachtig",
    "materials": [
     "acryl"
    ]
@@ -120,32 +168,40 @@
    ]
   },
   {
-   "id": "leckerli",
-   "name": "Leckerli One",
-   "style": "Speels",
-   "materials": [
-    "acryl"
-   ]
-  },
-  {
-   "id": "oleoscript",
-   "name": "Oleo Script",
+   "id": "lobster",
+   "name": "Lobster",
    "style": "Retro",
    "materials": [
     "acryl"
    ]
   },
   {
-   "id": "lilyscript",
-   "name": "Lily Script One",
-   "style": "Speels",
+   "id": "oleoscriptbold",
+   "name": "Oleo Script Bold",
+   "style": "Krachtig",
    "materials": [
     "acryl"
    ]
   },
   {
-   "id": "sofia",
-   "name": "Sofia",
+   "id": "fugazone",
+   "name": "Fugaz One",
+   "style": "Krachtig",
+   "materials": [
+    "acryl"
+   ]
+  },
+  {
+   "id": "chicle",
+   "name": "Chicle",
+   "style": "Retro",
+   "materials": [
+    "acryl"
+   ]
+  },
+  {
+   "id": "kavoon",
+   "name": "Kavoon",
    "style": "Speels",
    "materials": [
     "acryl"
