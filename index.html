@@ -25,9 +25,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
-  <script type="module" crossorigin src="./assets/index-j6JLb2Ox.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/site-BOxGoPtz.js">
-  <link rel="stylesheet" crossorigin href="./assets/site-BErqJif1.css">
+  <script type="module" crossorigin src="./assets/index-DEt8i4pt.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/site-DIlpv9OY.js">
+  <link rel="stylesheet" crossorigin href="./assets/site-DDlQQZK8.css">
 </head>
 <body>
 <header class="top">
@@ -64,8 +64,19 @@
         <div class="styles" id="groups" role="radiogroup" aria-label="Soort acryl"></div>
       </div>
       <div class="swatches" id="swatches" role="radiogroup" aria-label="Kleur"></div>
+      <p class="hint" id="colorNote" hidden></p>
     </div>
 
+    <div class="field">
+      <div class="label-row">
+        <span class="label">Achterplaat <span id="backerName" class="val"></span></span>
+      </div>
+      <div class="opts small" id="backerOn" role="radiogroup" aria-label="Achterplaat"></div>
+      <div id="backerBox" hidden>
+        <div class="swatches tight" id="backerColors" role="radiogroup" aria-label="Kleur van de achterplaat"></div>
+        <p class="hint" id="backerHint"></p>
+      </div>
+    </div>
     <div class="field">
       <div class="label-row">
         <span class="label">Lettertype <span id="fontName" class="val"></span></span>
@@ -92,8 +103,12 @@
       <div class="swatches" id="chainColors" role="radiogroup" aria-label="Ketting of bandje"></div>
     </div>
     <div class="field">
-      <span class="label">Maat van de hanger</span>
-      <div class="opts small" id="sizes" role="radiogroup" aria-label="Maat van de hanger"></div>
+      <div class="label-row">
+        <span class="label">Grootte</span>
+        <span class="sizeval" id="sizeVal"></span>
+      </div>
+      <input type="range" id="sizeF" class="slider" min="100" max="140" step="1" value="120" aria-label="Grootte van de hanger">
+      <div class="opts small sizes" id="sizes" role="radiogroup" aria-label="Maat van de hanger"></div>
     </div>
     <div class="field">
       <span class="label">Kettinglengte</span>
