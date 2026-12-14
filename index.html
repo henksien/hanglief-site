@@ -25,9 +25,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
-  <script type="module" crossorigin src="./assets/index-DEt8i4pt.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/site-DIlpv9OY.js">
-  <link rel="stylesheet" crossorigin href="./assets/site-DDlQQZK8.css">
+  <script type="module" crossorigin src="./assets/index-BoTVUwiR.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/site-xxAgLFMQ.js">
+  <link rel="stylesheet" crossorigin href="./assets/site-D2cEW_fa.css">
 </head>
 <body>
 <header class="top">
@@ -39,6 +39,8 @@
   <section class="stage" aria-label="Voorbeeld van je hanger">
     <div class="ghost" id="ghost" aria-hidden="true">Mickey</div>
     <svg id="pendant" role="img" aria-label="Voorbeeld van de hanger"></svg>
+    <div class="v3d" id="v3d" hidden aria-label="Hanger in 3D, sleep om te draaien"><div class="v3d-obj" id="v3dObj"></div><p class="v3d-hint">Sleep om te draaien</p></div>
+    <button type="button" class="v3d-btn" id="v3dBtn" aria-pressed="false">Draai in 3D</button>
     <div class="stage-foot">
       <span id="dims">–</span>
       <span id="note" class="note" role="status"></span>
@@ -74,6 +76,8 @@
       <div class="opts small" id="backerOn" role="radiogroup" aria-label="Achterplaat"></div>
       <div id="backerBox" hidden>
         <div class="swatches tight" id="backerColors" role="radiogroup" aria-label="Kleur van de achterplaat"></div>
+        <div class="label-row sub"><span class="sublabel">Rand rond de naam</span><span class="sizeval" id="backerMmVal"></span></div>
+        <input type="range" id="backerMm" class="slider" min="15" max="40" step="1" value="22" aria-label="Rand van de achterplaat in millimeters">
         <p class="hint" id="backerHint"></p>
       </div>
     </div>
