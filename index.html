@@ -25,9 +25,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
-  <script type="module" crossorigin src="./assets/index-vVxVDsNh.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/site-B_Ca7pS9.js">
-  <link rel="stylesheet" crossorigin href="./assets/site-ko0bL44h.css">
+  <script type="module" crossorigin src="./assets/index-CdC2Mt3k.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/site-D8y9RT50.js">
+  <link rel="stylesheet" crossorigin href="./assets/site-BG6I-N-k.css">
 </head>
 <body>
 <header class="top">
@@ -204,10 +204,18 @@
       <label>Land<select name="country" autocomplete="country"><option value="NL">Nederland</option><option value="BE">België</option></select></label>
       <label>Telefoon <small>(optioneel)</small><input name="phone" type="tel" autocomplete="tel"></label>
     </div>
+    <div class="promo" id="promo">
+      <button type="button" class="linkbtn" id="promoOpen">Heb je een kortingscode?</button>
+      <div class="promo-row" id="promoRow" hidden>
+        <label>Kortingscode<input name="promo" id="promoIn" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="40"></label>
+        <button type="button" class="promo-btn" id="promoApply">Toepassen</button>
+      </div>
+      <p class="promo-msg" id="promoMsg" role="status"></p>
+    </div>
     <label class="check"><input type="checkbox" name="terms" required><span>Ik ga akkoord met de <a href="./voorwaarden.html" target="_blank">algemene voorwaarden</a> en weet dat een hanger met naam maatwerk is, zonder herroepingsrecht.</span></label>
     <p class="co-err" id="coErr" role="alert"></p>
     <button class="buy wide" id="coPay" type="submit">Afrekenen</button>
-    <p class="fine">Je betaalt veilig via Mollie met iDEAL | Wero, Bancontact of creditcard.</p>
+    <p class="fine" id="coFine">Je betaalt veilig via Mollie met iDEAL | Wero, Bancontact of creditcard.</p>
   </form>
 </dialog>
 
