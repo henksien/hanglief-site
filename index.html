@@ -25,9 +25,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
-  <script type="module" crossorigin src="./assets/index-ClnH-fw1.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/site-CRrnWTdU.js">
-  <link rel="stylesheet" crossorigin href="./assets/site-WhWALEXJ.css">
+  <script type="module" crossorigin src="./assets/index-DEHMRVXw.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/site-DY2OkVad.js">
+  <link rel="stylesheet" crossorigin href="./assets/site-BquAxukC.css">
 </head>
 <body>
 <header class="top">
@@ -110,7 +110,7 @@
     </div>
 
     <div class="buy-row">
-      <div class="price"><span id="price">€ 0</span><small>incl. koord en gratis verzending</small></div>
+      <div class="price"><span id="price">€ 0</span><small>incl. koord en gratis verzending</small><button type="button" class="cartbadge" id="cartBadge" hidden></button></div>
       <button id="buy" class="buy" type="button">Bestel</button>
     </div>
     <p class="spots" id="spots" role="status" hidden></p>
@@ -125,6 +125,13 @@
     <div><h3>Wij snijden</h3><p>Je ontwerp gaat direct naar de laser in ons atelier in Amsterdam. Daarna werken we elke hanger met de hand af.</p></div>
     <div><h3>Jij draagt</h3><p>Gratis verzonden binnen 5 werkdagen, of met spoed de volgende werkdag (besteld vóór 17:00). Aan een satijnkoord, klaar om te dragen of te geven.</p></div>
   </div>
+</section>
+
+<section class="real" aria-labelledby="real-t">
+  <figure>
+    <img src="./foto/mickey-net-van-de-laser.webp" width="1080" height="810" loading="lazy" decoding="async" alt="Een hanger met de naam Mickey in fluor rood acryl, net uitgesneden, op het rooster van onze lasersnijder">
+    <figcaption><h2 id="real-t">Net van de laser</h2><p>Geen render, gewoon ons atelier. Mickey in fluor rood, 3 mm acryl, precies zoals hij in de studio stond.</p></figcaption>
+  </figure>
 </section>
 
 <section class="how" aria-labelledby="gids-t">
@@ -182,8 +189,9 @@
   <form id="co" novalidate>
     <button type="button" class="x" id="dlgClose" aria-label="Sluiten">×</button>
     <h2 id="dlgTitle">Bijna van jou</h2>
-    <p id="dlgText" class="sum"></p>
-    <div class="ship"><span class="label">Levering</span><div class="opts small" id="ship" role="radiogroup" aria-label="Levering"></div></div>
+    <ul id="cart" class="cart" aria-label="Je hangers"></ul>
+    <button type="button" class="addmore" id="addMore">+ Nog een hanger ontwerpen</button>
+    <div class="ship"><span class="label">Levering</span><div class="opts small" id="ship" role="radiogroup" aria-label="Levering"></div><p class="coship" id="coShip"></p></div>
     <div class="grid">
       <label class="full">E-mail<input name="email" type="email" autocomplete="email" required></label>
       <label class="full">Naam<input name="name" autocomplete="name" required></label>
