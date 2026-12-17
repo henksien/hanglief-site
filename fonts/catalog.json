@@ -1,5 +1,5 @@
 {
- "_toelichting": "Geselecteerde lettertypes (sierlijke haarlijn-fonts verwijderd 2026-12-13: te dun om mooi te snijden) voor de configurator. materials: waarin het font betrouwbaar te maken is (getest met src/evaluate-fonts.ts). Messing (lijn 1,5 mm, frees 1 mm) alleen voor fonts die er na visuele keuring strak uitzien; bij de rest lopen binnenruimtes dicht. style: filter in de configurator. Licenties in fonts/licenses (SIL OFL 1.1 of Apache 2.0, commercieel gebruik toegestaan). 2026-12-14: 7 stevige lettertypes toegevoegd na keuring met src/evaluate-new.ts (één stuk, geen losse brugjes, binnenruimtes open) en visuele controle. 2026-12-17: 3 vette lettertypes (stijl Vet: Shrikhand, Chango, Coiny) voor de nieuwe Blijfhangen-uitstraling. Gekozen omdat hun letters vanzelf tegen elkaar staan: één stuk zonder brugjes. Echte blokletters (Bungee, Titan One, Rubik Mono, Archivo Black) en Cherry Bomb One afgekeurd: zonder achterplaat hebben die lelijke brugjes nodig.",
+ "_toelichting": "Geselecteerde lettertypes (sierlijke haarlijn-fonts verwijderd 2026-12-13: te dun om mooi te snijden) voor de configurator. materials: waarin het font betrouwbaar te maken is (getest met src/evaluate-fonts.ts). Messing (lijn 1,5 mm, frees 1 mm) alleen voor fonts die er na visuele keuring strak uitzien; bij de rest lopen binnenruimtes dicht. style: filter in de configurator. Licenties in fonts/licenses (SIL OFL 1.1 of Apache 2.0, commercieel gebruik toegestaan). 2026-12-14: 7 stevige lettertypes toegevoegd na keuring met src/evaluate-new.ts (één stuk, geen losse brugjes, binnenruimtes open) en visuele controle. 2026-12-17: 3 vette lettertypes (stijl Vet: Shrikhand, Chango, Coiny) voor de nieuwe Blijfhangen-uitstraling. Gekozen omdat hun letters vanzelf tegen elkaar staan: één stuk zonder brugjes. Cherry Bomb One afgekeurd. 4 blokletters (stijl Blok: Bungee, Titan One, Archivo Black, Rubik Mono One) alleen met achterplaat: de letters worden los gesneden en op de plaat gelijmd (looseLetters, BLOCK_FONTS in options.ts), zonder brugjes.",
  "fonts": [
   {
    "id": "pacifico",
@@ -219,6 +219,38 @@
    "id": "coiny",
    "name": "Coiny",
    "style": "Vet",
+   "materials": [
+    "acryl"
+   ]
+  },
+  {
+   "id": "bungee",
+   "name": "Bungee",
+   "style": "Blok",
+   "materials": [
+    "acryl"
+   ]
+  },
+  {
+   "id": "titanone",
+   "name": "Titan One",
+   "style": "Blok",
+   "materials": [
+    "acryl"
+   ]
+  },
+  {
+   "id": "archivoblack",
+   "name": "Archivo Black",
+   "style": "Blok",
+   "materials": [
+    "acryl"
+   ]
+  },
+  {
+   "id": "rubikmonoone",
+   "name": "Rubik Mono One",
+   "style": "Blok",
    "materials": [
     "acryl"
    ]
