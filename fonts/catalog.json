@@ -222,38 +222,6 @@
    "materials": [
     "acryl"
    ]
-  },
-  {
-   "id": "bungee",
-   "name": "Bungee",
-   "style": "Blok",
-   "materials": [
-    "acryl"
-   ]
-  },
-  {
-   "id": "titanone",
-   "name": "Titan One",
-   "style": "Blok",
-   "materials": [
-    "acryl"
-   ]
-  },
-  {
-   "id": "archivoblack",
-   "name": "Archivo Black",
-   "style": "Blok",
-   "materials": [
-    "acryl"
-   ]
-  },
-  {
-   "id": "rubikmonoone",
-   "name": "Rubik Mono One",
-   "style": "Blok",
-   "materials": [
-    "acryl"
-   ]
   }
  ]
 }
