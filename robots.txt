@@ -1,6 +1,6 @@
-# Hanglief – iedereen welkom, ook AI-zoekmachines
+# Blijfhangen – iedereen welkom, ook AI-zoekmachines
 User-agent: *
 Allow: /
 Disallow: /bedankt.html
 
-Sitemap: https://hanglief.nl/sitemap.xml
+Sitemap: https://blijfhangen.nl/sitemap.xml
