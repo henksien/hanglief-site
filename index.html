@@ -25,9 +25,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
-  <script type="module" crossorigin src="./assets/index-LGkD6KC2.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/site-B5cP8UaV.js">
-  <link rel="stylesheet" crossorigin href="./assets/site-CKi8SbCn.css">
+  <script type="module" crossorigin src="./assets/index-t4Ul3neS.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/site-BGIR6Epx.js">
+  <link rel="stylesheet" crossorigin href="./assets/site-qjJpq791.css">
 </head>
 <body>
 <header class="top">
@@ -40,10 +40,18 @@
     <div class="ghost" id="ghost" aria-hidden="true">Mickey</div>
     <svg id="pendant" role="img" aria-label="Voorbeeld van de hanger"></svg>
     <p class="eye-cue" id="eyeCue" role="status" hidden></p>
+    <button type="button" class="eye-auto" id="eyeAuto" hidden>Of laat ons de beste plek kiezen</button>
     <div class="eye-pop" id="eyePop" role="dialog" aria-label="Oogje aanpassen" hidden>
       <div class="eye-pop-row" id="eyeMode" role="radiogroup" aria-label="Soort oogje">
-        <button type="button" role="radio" data-in="1" aria-checked="false">In de letter</button>
-        <button type="button" role="radio" data-in="0" aria-checked="false">Ringetje erbuiten</button>
+        <button type="button" role="radio" data-form="in" aria-checked="false">In de letter</button>
+        <button type="button" role="radio" data-form="half" aria-checked="false">Half rondje</button>
+        <button type="button" role="radio" data-form="ring" aria-checked="false">Ringetje</button>
+      </div>
+      <div class="eye-pop-row gap" id="eyeGap" hidden>
+        <span class="eye-gap-label">Afstand tot de letter</span>
+        <button type="button" id="eyeGapLess" aria-label="Dichter bij de letter">−</button>
+        <output id="eyeGapVal" aria-live="polite">0 mm</output>
+        <button type="button" id="eyeGapMore" aria-label="Verder van de letter">+</button>
       </div>
       <p class="eye-pop-note" id="eyePopNote" hidden></p>
       <div class="eye-pop-row acts"><button type="button" id="eyeDel">Verwijder</button><button type="button" id="eyePopClose">Klaar</button></div>
@@ -95,7 +103,7 @@
       <div class="drow"><span>Dikte</span><div class="opts small" id="weight" role="radiogroup" aria-label="Dikte van de letters"></div></div>
       <div class="drow"><span>Ophangen</span><div class="opts small" id="hang" role="radiogroup" aria-label="Ophangen"></div></div>
       <div class="drow"><span>Gat</span><div class="holerow"><input type="range" id="holeMm" class="slider" min="15" max="35" step="1" value="16" aria-label="Diameter van het gat in het oogje in millimeters"><span class="sizeval" id="holeMmVal"></span></div></div>
-      <p class="hint"><span id="eyesHint">Oogjes zet je zelf: klik in het voorbeeld op de plek waar je er een wil, één of twee. Sleep om te verschuiven.</span> <button type="button" id="eyesReset" class="linkbtn" hidden>Haal oogjes weg</button></p>
+      <p class="hint"><span id="eyesHint">Oogjes zet je zelf: klik in het voorbeeld op de plek waar je er een wil, één of twee. Sleep om te verschuiven.</span> <button type="button" id="eyesAuto" class="linkbtn">Laat ons de beste plek kiezen</button> <button type="button" id="eyesReset" class="linkbtn" hidden>Haal oogjes weg</button></p>
     </div>
 
     <div class="field">
