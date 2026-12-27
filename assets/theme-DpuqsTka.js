@@ -14,4 +14,4 @@
       </div>
     </div>
     <p class="copy">© ${e} Blijfhangen · Betalen met iDEAL | Wero en creditcard via Mollie</p>
-  </footer>`}export{a as n,o as r,t};
+  </footer>`}var s=`blijfhangen-thema`,c={dag:`#f5f1ea`,nacht:`#0b0909`};`${s}${c.dag}`;var l=`<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg>`,u=`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.3 8.3 0 0 1 9.8 4a8.3 8.3 0 1 0 10.2 10.2z"/></svg>`;function d(){let e=document.documentElement,t=document.createElement(`button`);t.type=`button`,t.className=`theme-btn`;let n=()=>e.dataset.theme===`dag`,r=()=>{t.innerHTML=n()?`${u}Nacht`:`${l}Dag`,t.setAttribute(`aria-label`,n()?`Nacht: zet de site op donker`:`Dag: zet de site op licht`)};return t.onclick=()=>{let t=n()?`nacht`:`dag`;t===`dag`?e.dataset.theme=`dag`:delete e.dataset.theme,document.querySelector(`meta[name="theme-color"]`)?.setAttribute(`content`,c[t]);try{localStorage.setItem(s,t)}catch{}r()},r(),t}export{o as i,t as n,a as r,d as t};
