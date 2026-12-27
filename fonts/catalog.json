@@ -66,7 +66,9 @@
    "materials": [
     "acryl"
    ]
-  },
+  }
+ ],
+ "oud": [
   {
    "id": "graduate",
    "name": "Graduate",
@@ -74,9 +76,7 @@
    "materials": [
     "acryl"
    ]
-  }
- ],
- "oud": [
+  },
   {
    "id": "damion",
    "name": "Damion",
