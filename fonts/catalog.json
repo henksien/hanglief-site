@@ -11,18 +11,76 @@
    ]
   },
   {
-   "id": "damion",
-   "name": "Damion",
-   "style": "Handschrift",
+   "id": "sacramento",
+   "name": "Sacramento",
+   "style": "Dun",
    "materials": [
     "acryl",
     "messing"
    ]
   },
   {
-   "id": "sacramento",
-   "name": "Sacramento",
-   "style": "Fijn",
+   "id": "shrikhand",
+   "name": "Shrikhand",
+   "style": "Dik",
+   "materials": [
+    "acryl"
+   ]
+  },
+  {
+   "id": "greatvibes",
+   "name": "Great Vibes",
+   "style": "Sierlijk",
+   "materials": [
+    "acryl"
+   ]
+  },
+  {
+   "id": "permanentmarker",
+   "name": "Permanent Marker",
+   "style": "Stoer",
+   "materials": [
+    "acryl"
+   ]
+  },
+  {
+   "id": "dynapuff",
+   "name": "DynaPuff",
+   "style": "Bubbel",
+   "materials": [
+    "acryl"
+   ]
+  },
+  {
+   "id": "sarina",
+   "name": "Sarina",
+   "style": "Retro",
+   "materials": [
+    "acryl"
+   ]
+  },
+  {
+   "id": "cherryswash",
+   "name": "Cherry Swash",
+   "style": "Klassiek",
+   "materials": [
+    "acryl"
+   ]
+  },
+  {
+   "id": "graduate",
+   "name": "Graduate",
+   "style": "College",
+   "materials": [
+    "acryl"
+   ]
+  }
+ ],
+ "oud": [
+  {
+   "id": "damion",
+   "name": "Damion",
+   "style": "Handschrift",
    "materials": [
     "acryl",
     "messing"
@@ -37,22 +95,6 @@
    ]
   },
   {
-   "id": "sarina",
-   "name": "Sarina",
-   "style": "Penseel",
-   "materials": [
-    "acryl"
-   ]
-  },
-  {
-   "id": "shrikhand",
-   "name": "Shrikhand",
-   "style": "Vet",
-   "materials": [
-    "acryl"
-   ]
-  },
-  {
    "id": "caprasimo",
    "name": "Caprasimo",
    "style": "Dik en rond",
@@ -60,16 +102,6 @@
     "acryl"
    ]
   },
-  {
-   "id": "cherryswash",
-   "name": "Cherry Swash",
-   "style": "Stoer",
-   "materials": [
-    "acryl"
-   ]
-  }
- ],
- "oud": [
   {
    "id": "leckerli",
    "name": "Leckerli One",
