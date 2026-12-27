@@ -2,6 +2,14 @@
  "_toelichting": "Lettertypes in de configurator (fonts) en lettertypes die alleen nog voor oude mandjes en bestellingen te maken zijn (oud, niet meer te kiezen). 2026-12-27, jan: van 27 naar 8, want ze leken te veel op elkaar; elk lettertype heeft nu een eigen stijl. Gekozen na keuring van ruim 170 lettertypes in de echte snijvorm: letters die vanzelf op elkaar aansluiten, zonder brugjes of lijn. materials: waarin het font betrouwbaar te maken is. style: korte omschrijving, op de site bij het lettertype. Licenties in fonts/licenses (SIL OFL 1.1 of Apache 2.0, commercieel gebruik toegestaan).",
  "fonts": [
   {
+   "id": "sarina",
+   "name": "Sarina",
+   "style": "Retro",
+   "materials": [
+    "acryl"
+   ]
+  },
+  {
    "id": "pacifico",
    "name": "Pacifico",
    "style": "Rond",
@@ -47,14 +55,6 @@
    "id": "dynapuff",
    "name": "DynaPuff",
    "style": "Bubbel",
-   "materials": [
-    "acryl"
-   ]
-  },
-  {
-   "id": "sarina",
-   "name": "Sarina",
-   "style": "Retro",
    "materials": [
     "acryl"
    ]
